@@ -49,6 +49,7 @@ DOMAIN-SUFFIX,ttvnw.net
 DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchsvc.net
+DOMAIN,d1ndex63qxojbr.cloudfront.net
 
 # 美国域名
 DOMAIN-SUFFIX,us
