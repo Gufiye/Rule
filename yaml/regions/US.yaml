@@ -41,4 +41,5 @@ payload:
   - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,twitchcdn.net
   - DOMAIN-SUFFIX,twitchsvc.net
+  - DOMAIN,d1ndex63qxojbr.cloudfront.net
   - DOMAIN-SUFFIX,us
