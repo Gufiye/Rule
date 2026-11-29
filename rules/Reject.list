@@ -35,6 +35,7 @@ DOMAIN-SUFFIX,confiant-integrations.net
 DOMAIN-SUFFIX,sdk.fra-01.braze.eu
 DOMAIN-SUFFIX,sdk-api-v1.singular.net
 DOMAIN-SUFFIX,api.mixpanel.com
+DOMAIN,s2s.singular.net
 
 # Unity Ads 广告 SDK
 DOMAIN-SUFFIX,unityads.unity3d.com
