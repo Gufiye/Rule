@@ -26,6 +26,7 @@ payload:
   - DOMAIN-SUFFIX,sdk-api-v1.singular.net
   - DOMAIN-SUFFIX,api.mixpanel.com
   - DOMAIN,s2s.singular.net
+  - DOMAIN,api.sprig.com
   - DOMAIN-SUFFIX,unityads.unity3d.com
   - DOMAIN-SUFFIX,mediation.unity3d.com
   - DOMAIN-SUFFIX,iads.unity3d.com
