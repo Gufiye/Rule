@@ -6,9 +6,42 @@ payload:
   - DOMAIN-SUFFIX,samsung.com
   - DOMAIN-SUFFIX,ospserver.net
   - DOMAIN-SUFFIX,tizen.org
-  - DOMAIN-KEYWORD,samsung
   - DOMAIN-SUFFIX,smartthings.com
   - DOMAIN-SUFFIX,bixbyllm.com
   - DOMAIN-SUFFIX,samqaicongen.com
   - DOMAIN-SUFFIX,sec-smartswitch.com
+  - DOMAIN-SUFFIX,apps-support-samsung.com
+  - DOMAIN-SUFFIX,samsung-dict.com
+  - DOMAIN-SUFFIX,samsung-gamelauncher.com
+  - DOMAIN-SUFFIX,samsung-news.com
+  - DOMAIN-SUFFIX,samsung.com.cn
+  - DOMAIN-SUFFIX,samsungapis.com
+  - DOMAIN-SUFFIX,samsungapps.com
+  - DOMAIN-SUFFIX,samsungassistant.cn
+  - DOMAIN-SUFFIX,samsungcareplus.com
+  - DOMAIN-SUFFIX,samsungcloudcn.com
+  - DOMAIN-SUFFIX,samsungcloudplatform.com
+  - DOMAIN-SUFFIX,samsungconnectivity.com
+  - DOMAIN-SUFFIX,samsungconsent.cn
+  - DOMAIN-SUFFIX,samsungconsent.com
+  - DOMAIN-SUFFIX,samsungdive.com
+  - DOMAIN-SUFFIX,samsungdm.com
+  - DOMAIN-SUFFIX,samsungenergydr.com
+  - DOMAIN-SUFFIX,samsungfind.com
+  - DOMAIN-SUFFIX,samsunggalaxy.com.cn
+  - DOMAIN-SUFFIX,samsunghealth.com
+  - DOMAIN-SUFFIX,samsunghealthanalytics.com
+  - DOMAIN-SUFFIX,samsungiotcloud.cn
+  - DOMAIN-SUFFIX,samsungiotcloud.com
+  - DOMAIN-SUFFIX,samsungiots.com
+  - DOMAIN-SUFFIX,samsungmdec.com
+  - DOMAIN-SUFFIX,samsungmobile.com
+  - DOMAIN-SUFFIX,samsungmwallet.com
+  - DOMAIN-SUFFIX,samsungosp.com
+  - DOMAIN-SUFFIX,samsungosp.com.cn
+  - DOMAIN-SUFFIX,samsungpass.com
+  - DOMAIN-SUFFIX,samsungrs.com
+  - DOMAIN-SUFFIX,samsungsds.com
+  - DOMAIN-SUFFIX,samsungsiminfo.com
+  - DOMAIN-SUFFIX,samsungweather.com
   - DOMAIN,api.knox-matrix.com
