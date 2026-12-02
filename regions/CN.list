@@ -93,21 +93,6 @@ IP-CIDR,192.168.0.0/16,no-resolve
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,172.16.0.0/12,no-resolve
 
-# Samsung
-DOMAIN-SUFFIX,galaxyappstore.com
-DOMAIN-SUFFIX,goodlocklabs.com
-DOMAIN-SUFFIX,samsungknowledge.com
-DOMAIN-SUFFIX,samsungcloud.com
-DOMAIN-SUFFIX,samsung.com
-DOMAIN-SUFFIX,ospserver.net
-DOMAIN-SUFFIX,tizen.org
-DOMAIN-KEYWORD,samsung
-DOMAIN-SUFFIX,smartthings.com
-DOMAIN-SUFFIX,bixbyllm.com
-DOMAIN-SUFFIX,samqaicongen.com
-DOMAIN-SUFFIX,sec-smartswitch.com
-DOMAIN,api.knox-matrix.com
-
 # 硬件厂商
 # NVIDIA
 DOMAIN-SUFFIX,nvidia.com
