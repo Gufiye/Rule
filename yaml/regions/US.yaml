@@ -42,4 +42,6 @@ payload:
   - DOMAIN-SUFFIX,twitchcdn.net
   - DOMAIN-SUFFIX,twitchsvc.net
   - DOMAIN,d1ndex63qxojbr.cloudfront.net
+  - DOMAIN-SUFFIX,www.notion.so
+  - DOMAIN-SUFFIX,mg.updates.notion.com
   - DOMAIN-SUFFIX,us
