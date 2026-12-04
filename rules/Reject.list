@@ -253,3 +253,6 @@ DOMAIN,infoevent.startappservice.com
 
 # 亚马逊广告（2026-11-15 Speedtest 截图）
 DOMAIN-SUFFIX,amazon-adsystem.com
+
+# 尼尔森收视测量（2026-12-04 Twitch 截图）
+DOMAIN-SUFFIX,imrworldwide.com
