@@ -173,3 +173,4 @@ payload:
   - DOMAIN,adsmetadata.startappservice.com
   - DOMAIN,infoevent.startappservice.com
   - DOMAIN-SUFFIX,amazon-adsystem.com
+  - DOMAIN-SUFFIX,imrworldwide.com
