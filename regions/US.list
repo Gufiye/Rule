@@ -51,5 +51,9 @@ DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN,d1ndex63qxojbr.cloudfront.net
 
+# Notion
+DOMAIN-SUFFIX,www.notion.so
+DOMAIN-SUFFIX,mg.updates.notion.com
+
 # 美国域名
 DOMAIN-SUFFIX,us
