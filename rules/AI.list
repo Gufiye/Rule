@@ -53,7 +53,6 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,browser-intake-us5-datadoghq.com
-DOMAIN,cdn.usefathom.com
 DOMAIN,api3.siftscience.com
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR,34.186.249.240/32,no-resolve
