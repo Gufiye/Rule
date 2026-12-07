@@ -300,7 +300,9 @@ IP-CIDR,223.109.212.254/32,no-resolve
 
 
 
-# IP 国内接入点（标注：国内段，2026-11-06 用户要求一并入表）(14条)
+# IP 国内接入点（标注：国内段，2026-11-06 用户要求一并入表）(16条)
+IP-CIDR,49.51.77.161/32,no-resolve
+IP-CIDR,49.51.78.184/32,no-resolve
 IP-CIDR,106.55.216.230/32,no-resolve
 IP-CIDR,111.13.40.28/32,no-resolve
 IP-CIDR,111.13.141.211/32,no-resolve
