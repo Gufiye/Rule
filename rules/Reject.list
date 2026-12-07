@@ -237,6 +237,7 @@ DOMAIN,ulogs.umengcloud.com
 
 # Adobe 标签管理（DTM 统计/营销标签）
 DOMAIN-SUFFIX,adobedtm.com
+DOMAIN,octopus.data.adobedc.net
 
 # 酷安广告/统计 SDK（2026-11-12 FlClash 截图，试拦）
 DOMAIN-SUFFIX,statisticslinks.com
@@ -256,6 +257,25 @@ DOMAIN-SUFFIX,amazon-adsystem.com
 
 # 尼尔森收视测量（2026-12-04 Twitch 截图）
 DOMAIN-SUFFIX,imrworldwide.com
+
+# 广告归因/测量（2026-12-07 自查移入）
+DOMAIN-SUFFIX,match.adsrvr.org
+DOMAIN-SUFFIX,sp.analytics.yahoo.com
+DOMAIN-SUFFIX,c-hsbc.lytics.io
+
+# Tealium 数据采集（2026-12-07 自查移入）
+DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
+DOMAIN-SUFFIX,visitor-service-ap-northeast-1.tealiumiq.com
+DOMAIN-SUFFIX,collect-ap-east-1.tealiumiq.com
+DOMAIN-SUFFIX,collect-ap-northeast-1.tealiumiq.com
+DOMAIN-SUFFIX,datacloud.tealiumiq.com
+
+# 网站分析/遥测（2026-12-07 自查移入）
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,cloudflareinsights-cn.com
+DOMAIN,opgg.rybbit.com
+DOMAIN,cdn.usefathom.com
+DOMAIN,logx.optimizely.com
 
 # Microsoft 遥测（2026-12-07 FlClash 截图）
 DOMAIN-SUFFIX,in.appcenter.ms
