@@ -72,7 +72,6 @@ payload:
   - DOMAIN,cloud-log.yy.com
   - DOMAIN,mobads-logs.baidu.com
   - DOMAIN,nsclick.baidu.com
-  - DOMAIN,otheve.beacon.qq.com
   - DOMAIN,union-dracoapi.yy.com
   - DOMAIN-SUFFIX,volceapplog.com
   - DOMAIN,im-x.jd.com
