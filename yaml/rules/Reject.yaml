@@ -165,6 +165,7 @@ payload:
   - DOMAIN,log.umsns.com
   - DOMAIN,ulogs.umengcloud.com
   - DOMAIN-SUFFIX,adobedtm.com
+  - DOMAIN,octopus.data.adobedc.net
   - DOMAIN-SUFFIX,statisticslinks.com
   - DOMAIN-SUFFIX,birdgesdk.com
   - DOMAIN-SUFFIX,mmstat.com
@@ -174,4 +175,17 @@ payload:
   - DOMAIN,infoevent.startappservice.com
   - DOMAIN-SUFFIX,amazon-adsystem.com
   - DOMAIN-SUFFIX,imrworldwide.com
+  - DOMAIN-SUFFIX,match.adsrvr.org
+  - DOMAIN-SUFFIX,sp.analytics.yahoo.com
+  - DOMAIN-SUFFIX,c-hsbc.lytics.io
+  - DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
+  - DOMAIN-SUFFIX,visitor-service-ap-northeast-1.tealiumiq.com
+  - DOMAIN-SUFFIX,collect-ap-east-1.tealiumiq.com
+  - DOMAIN-SUFFIX,collect-ap-northeast-1.tealiumiq.com
+  - DOMAIN-SUFFIX,datacloud.tealiumiq.com
+  - DOMAIN-SUFFIX,cloudflareinsights.com
+  - DOMAIN-SUFFIX,cloudflareinsights-cn.com
+  - DOMAIN,opgg.rybbit.com
+  - DOMAIN,cdn.usefathom.com
+  - DOMAIN,logx.optimizely.com
   - DOMAIN-SUFFIX,in.appcenter.ms
