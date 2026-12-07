@@ -233,6 +233,8 @@ payload:
   - IP-CIDR,223.109.212.141/32,no-resolve
   - IP-CIDR,223.109.212.142/32,no-resolve
   - IP-CIDR,223.109.212.254/32,no-resolve
+  - IP-CIDR,49.51.77.161/32,no-resolve
+  - IP-CIDR,49.51.78.184/32,no-resolve
   - IP-CIDR,106.55.216.230/32,no-resolve
   - IP-CIDR,111.13.40.28/32,no-resolve
   - IP-CIDR,111.13.141.211/32,no-resolve
