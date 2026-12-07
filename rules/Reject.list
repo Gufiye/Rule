@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,tiktokpangle-cdn-us.com
 # Google 广告 SDK（源自 Google.list「广告 SDK（App 内嵌）」组，原条目保留）
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN,imasdk.googleapis.com
