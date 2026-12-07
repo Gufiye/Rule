@@ -79,7 +79,7 @@ DOMAIN-KEYWORD,abchina
 # Wise
 DOMAIN-SUFFIX,wise.com
 
-# IBKR 
+# IBKR
 DOMAIN-SUFFIX,tipranks.com
 DOMAIN-SUFFIX,mcgw1.ibllc.com.cn
 DOMAIN-SUFFIX,mcgw1-hb1.ibllc.com.cn
@@ -100,14 +100,17 @@ DOMAIN-SUFFIX,nvidia.cn
 DOMAIN-SUFFIX,nvidia.partners
 DOMAIN-SUFFIX,geforce.com
 DOMAIN-SUFFIX,geforce.cn
+
 # AMD
 DOMAIN-SUFFIX,amd.com
 DOMAIN-SUFFIX,amd.com.cn
 DOMAIN-SUFFIX,radeon.com
+
 # Intel
 DOMAIN-SUFFIX,intel.com
 DOMAIN-SUFFIX,intel.cn
 DOMAIN-SUFFIX,intel.com.cn
+
 # ASUS
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,asus.com.cn
