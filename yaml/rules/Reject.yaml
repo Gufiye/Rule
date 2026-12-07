@@ -174,3 +174,4 @@ payload:
   - DOMAIN,infoevent.startappservice.com
   - DOMAIN-SUFFIX,amazon-adsystem.com
   - DOMAIN-SUFFIX,imrworldwide.com
+  - DOMAIN-SUFFIX,in.appcenter.ms
