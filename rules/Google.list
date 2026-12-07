@@ -69,7 +69,6 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,voice.telephony.goog
 
 # 广告 SDK（App 内嵌）
-DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,googletagmanager.com
 
 # Google IP 段（直连 IP、无域名时命中）
