@@ -40,10 +40,10 @@ payload:
   - DOMAIN-SUFFIX,playvalorant.com
   - DOMAIN-SUFFIX,teamfighttactics.com
   - DOMAIN-SUFFIX,playruneterra.com
+  - DOMAIN,com.riotgames.mobile.leagueconnect
   - DOMAIN-SUFFIX,prodregistryv2.org
   - DOMAIN-SUFFIX,beyondwickedmapping.org
   - DOMAIN-SUFFIX,featureassets.org
-  - DOMAIN,com.riotgames.mobile.leagueconnect
   - DOMAIN-SUFFIX,ninjakiwi.com
   - DOMAIN-SUFFIX,nkstatic.com
   - DOMAIN-SUFFIX,paradox-interactive.com
