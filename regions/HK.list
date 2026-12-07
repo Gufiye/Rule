@@ -37,7 +37,6 @@ DOMAIN-SUFFIX,tradingviewstore.com
 # OP.GG
 DOMAIN-SUFFIX,op.gg
 DOMAIN,opgg-static.akamaized.net
-DOMAIN,opgg.rybbit.com
 
 # ASUS
 DOMAIN-SUFFIX,asuscomm.com
@@ -47,7 +46,6 @@ DOMAIN-SUFFIX,octopuscards.com
 DOMAIN-SUFFIX,octopus-cards.com
 DOMAIN-SUFFIX,octopus.com.hk
 DOMAIN,octopus.queue-it.net
-DOMAIN,octopus.data.adobedc.net
 
 # Wikipedia
 DOMAIN-SUFFIX,wikipedia.org
