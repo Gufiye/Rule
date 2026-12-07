@@ -256,3 +256,6 @@ DOMAIN-SUFFIX,amazon-adsystem.com
 
 # 尼尔森收视测量（2026-12-04 Twitch 截图）
 DOMAIN-SUFFIX,imrworldwide.com
+
+# Microsoft 遥测（2026-12-07 FlClash 截图）
+DOMAIN-SUFFIX,in.appcenter.ms
