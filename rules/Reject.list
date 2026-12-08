@@ -262,6 +262,7 @@ DOMAIN-SUFFIX,imrworldwide.com
 DOMAIN-SUFFIX,match.adsrvr.org
 DOMAIN-SUFFIX,sp.analytics.yahoo.com
 DOMAIN-SUFFIX,c-hsbc.lytics.io
+DOMAIN-SUFFIX,gsght.com
 
 # Tealium 数据采集（2026-12-07 自查移入）
 DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
