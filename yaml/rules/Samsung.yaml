@@ -44,4 +44,5 @@ payload:
   - DOMAIN-SUFFIX,samsungsds.com
   - DOMAIN-SUFFIX,samsungsiminfo.com
   - DOMAIN-SUFFIX,samsungweather.com
+  - DOMAIN-SUFFIX,aibixby.com
   - DOMAIN,api.knox-matrix.com
