@@ -62,6 +62,7 @@ DOMAIN-SUFFIX,watcab01.blob.core.windows.net
 DOMAIN-SUFFIX,service.signalr.net
 DOMAIN,edgestorewebpme-d2hnhfgbgnfmfuha.z01.azurefd.net
 DOMAIN,relcomms-prod-dagnegedescbeefs.b02.azurefd.net
+DOMAIN,videoencodingpublic-hgeaeyeba8gycee3.b01.azurefd.net
 
 # 开发工具
 DOMAIN-SUFFIX,visualstudio.com
