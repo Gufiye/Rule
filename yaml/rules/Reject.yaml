@@ -179,6 +179,9 @@ payload:
   - DOMAIN-SUFFIX,sp.analytics.yahoo.com
   - DOMAIN-SUFFIX,c-hsbc.lytics.io
   - DOMAIN-SUFFIX,gsght.com
+  - DOMAIN-SUFFIX,cdn.cookielaw.org
+  - DOMAIN,px.ads.linkedin.com
+  - DOMAIN,tr.snapchat.com
   - DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
   - DOMAIN-SUFFIX,visitor-service-ap-northeast-1.tealiumiq.com
   - DOMAIN-SUFFIX,collect-ap-east-1.tealiumiq.com
