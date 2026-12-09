@@ -40,6 +40,7 @@ DOMAIN-SUFFIX,livefilestore.com
 DOMAIN-SUFFIX,microsoftpersonalcontent.com
 DOMAIN-SUFFIX,docs.live.net
 DOMAIN-SUFFIX,static.microsoft
+DOMAIN-SUFFIX,trouter.skype.com
 DOMAIN,config.edge.skype.com
 
 # 邮箱
