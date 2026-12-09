@@ -263,6 +263,9 @@ DOMAIN-SUFFIX,match.adsrvr.org
 DOMAIN-SUFFIX,sp.analytics.yahoo.com
 DOMAIN-SUFFIX,c-hsbc.lytics.io
 DOMAIN-SUFFIX,gsght.com
+DOMAIN-SUFFIX,cdn.cookielaw.org
+DOMAIN,px.ads.linkedin.com
+DOMAIN,tr.snapchat.com
 
 # Tealium 数据采集（2026-12-07 自查移入）
 DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
