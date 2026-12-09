@@ -8,6 +8,7 @@ payload:
   - DOMAIN-SUFFIX,taiwanmobile.com
   - DOMAIN-SUFFIX,seed.net.tw
   - DOMAIN-SUFFIX,speedtest.idv.tw
+  - DOMAIN,txg-speedtest.infinirc.com
   - DOMAIN-SUFFIX,online.sh.cn
   - DOMAIN-SUFFIX,hkspeedtest.com
   - DOMAIN-SUFFIX,hkspeedtest.netvigator.com
