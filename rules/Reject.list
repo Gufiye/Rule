@@ -267,6 +267,7 @@ DOMAIN-SUFFIX,cdn.cookielaw.org
 DOMAIN,px.ads.linkedin.com
 DOMAIN,tr.snapchat.com
 DOMAIN,capi-automation.s3.us-east-2.amazonaws.com
+DOMAIN,alb.reddit.com
 
 # Tealium 数据采集（2026-12-07 自查移入）
 DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
