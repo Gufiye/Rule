@@ -180,6 +180,7 @@ payload:
   - DOMAIN-SUFFIX,c-hsbc.lytics.io
   - DOMAIN-SUFFIX,gsght.com
   - DOMAIN-SUFFIX,cdn.cookielaw.org
+  - DOMAIN-SUFFIX,sc-static.net
   - DOMAIN,px.ads.linkedin.com
   - DOMAIN,tr.snapchat.com
   - DOMAIN,capi-automation.s3.us-east-2.amazonaws.com
