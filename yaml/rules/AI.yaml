@@ -54,5 +54,6 @@ payload:
   - DOMAIN-SUFFIX,cloud.microsoft
   - DOMAIN-SUFFIX,webpubsub.azure.com
   - DOMAIN-SUFFIX,ms-sso.copilot.com
+  - DOMAIN-SUFFIX,copilot.com
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,fscdn.eppo.cloud
