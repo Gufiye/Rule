@@ -17,6 +17,7 @@ payload:
   - DOMAIN-SUFFIX,surface.com
   - DOMAIN-SUFFIX,msftncsi.com
   - DOMAIN-SUFFIX,msedge.net
+  - IP-CIDR,216.74.105.202/32
   - DOMAIN-SUFFIX,office.net
   - DOMAIN-SUFFIX,onedrive.com
   - DOMAIN-SUFFIX,1drv.ms
