@@ -30,6 +30,7 @@ payload:
   - DOMAIN-SUFFIX,microsoftpersonalcontent.com
   - DOMAIN-SUFFIX,docs.live.net
   - DOMAIN-SUFFIX,static.microsoft
+  - DOMAIN-SUFFIX,trouter.skype.com
   - DOMAIN,config.edge.skype.com
   - DOMAIN-SUFFIX,outlook.com
   - DOMAIN-SUFFIX,hotmail.com
