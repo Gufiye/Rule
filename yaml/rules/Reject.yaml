@@ -184,6 +184,7 @@ payload:
   - DOMAIN,tr.snapchat.com
   - DOMAIN,capi-automation.s3.us-east-2.amazonaws.com
   - DOMAIN,alb.reddit.com
+  - DOMAIN,analytics.tiktok.com
   - DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
   - DOMAIN-SUFFIX,visitor-service-ap-northeast-1.tealiumiq.com
   - DOMAIN-SUFFIX,collect-ap-east-1.tealiumiq.com
