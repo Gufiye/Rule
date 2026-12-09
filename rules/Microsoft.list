@@ -25,6 +25,7 @@ DOMAIN-SUFFIX,c-msedge.net
 DOMAIN-SUFFIX,surface.com
 DOMAIN-SUFFIX,msftncsi.com
 DOMAIN-SUFFIX,msedge.net
+IP-CIDR,216.74.105.202/32
 
 # Office / OneDrive / SharePoint
 DOMAIN-SUFFIX,office.net
