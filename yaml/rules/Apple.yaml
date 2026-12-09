@@ -10,6 +10,7 @@ payload:
   - DOMAIN-SUFFIX,apple-cloudkit.com
   - DOMAIN-SUFFIX,apple-livephotoskit.com
   - DOMAIN-SUFFIX,apple-relay.cloudflare.com
+  - DOMAIN-SUFFIX,apple-relay.fastly-edge.com
   - DOMAIN-SUFFIX,me.com
   - DOMAIN-SUFFIX,mac.com
   - DOMAIN-SUFFIX,apple-mapkit.com
