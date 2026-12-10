@@ -208,6 +208,7 @@ DOMAIN,metadata.google.internal
 DOMAIN-WILDCARD,*pcdn*.biliapi.net
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN-SUFFIX,bvmlt.top
 DOMAIN-SUFFIX,szbdyd.com
 DOMAIN-SUFFIX,mountaintoys.cn
 
