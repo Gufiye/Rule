@@ -31,6 +31,8 @@ payload:
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,metaaivm.com
   - DOMAIN,production.museai.com
+  - DOMAIN,hatch.ecto1.ai
+  - DOMAIN,hatch.club
   - DOMAIN-SUFFIX,oculus.com
   - DOMAIN-SUFFIX,oculuscdn.com
   - DOMAIN-SUFFIX,oculusvr.com
