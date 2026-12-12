@@ -54,5 +54,7 @@ payload:
   - DOMAIN-SUFFIX,ms-sso.copilot.com
   - DOMAIN-SUFFIX,copilot.com
   - DOMAIN-SUFFIX,bingapis.com
+  - DOMAIN-SUFFIX,substrate.office.com
+  - DOMAIN-SUFFIX,designerapp.officeapps.live.com
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,fscdn.eppo.cloud
