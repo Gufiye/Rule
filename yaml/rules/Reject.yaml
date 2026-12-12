@@ -13,9 +13,8 @@ payload:
   - DOMAIN-SUFFIX,adjust.io
   - DOMAIN-SUFFIX,confiant-integrations.net
   - DOMAIN-SUFFIX,sdk.fra-01.braze.eu
-  - DOMAIN-SUFFIX,sdk-api-v1.singular.net
+  - DOMAIN-SUFFIX,singular.net
   - DOMAIN-SUFFIX,api.mixpanel.com
-  - DOMAIN,s2s.singular.net
   - DOMAIN,api.sprig.com
   - DOMAIN-SUFFIX,unityads.unity3d.com
   - DOMAIN-SUFFIX,mediation.unity3d.com
