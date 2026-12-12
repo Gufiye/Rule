@@ -1,9 +1,4 @@
 payload:
-  - PROCESS-NAME,com.facebook.katana
-  - PROCESS-NAME,com.instagram.android
-  - PROCESS-NAME,com.instagram.barcelona
-  - PROCESS-NAME,com.whatsapp
-  - PROCESS-NAME,com.facebook.aura
   - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,facebook.net
   - DOMAIN-SUFFIX,fb.com
