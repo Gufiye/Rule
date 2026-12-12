@@ -10,7 +10,6 @@ DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,crixet.com
 DOMAIN-SUFFIX,oaistatsig.com
-DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
@@ -60,7 +59,6 @@ DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,sydney.bing.com
 DOMAIN-SUFFIX,cloud.microsoft
 DOMAIN-SUFFIX,webpubsub.azure.com
-DOMAIN-SUFFIX,ms-sso.copilot.com
 DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,bingapis.com
 DOMAIN-SUFFIX,substrate.office.com
