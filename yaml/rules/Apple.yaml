@@ -21,7 +21,7 @@ payload:
   - DOMAIN-SUFFIX,shazam.com
   - DOMAIN-SUFFIX,apple-dns.net
   - DOMAIN-SUFFIX,apple-dns.com
-  - DOMAIN-SUFFIX,edge.apple
+  - DOMAIN-SUFFIX,apple
   - DOMAIN-SUFFIX,appsto.re
   - DOMAIN-SUFFIX,itun.es
   - DOMAIN-KEYWORD,push-apple.com.akadns.net
