@@ -36,7 +36,7 @@ DOMAIN-SUFFIX,shazam.com
 # DNS / 边缘
 DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple-dns.com
-DOMAIN-SUFFIX,edge.apple
+DOMAIN-SUFFIX,apple
 
 # 短链
 DOMAIN-SUFFIX,appsto.re
