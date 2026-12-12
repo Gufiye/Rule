@@ -62,6 +62,7 @@ DOMAIN-SUFFIX,cloud.microsoft
 DOMAIN-SUFFIX,webpubsub.azure.com
 DOMAIN-SUFFIX,ms-sso.copilot.com
 DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,bingapis.com
 
 # Perplexity
 DOMAIN-SUFFIX,perplexity.ai
