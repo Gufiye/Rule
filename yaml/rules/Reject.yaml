@@ -3,6 +3,7 @@ payload:
   - DOMAIN-SUFFIX,tiktokpangle-b.us
   - DOMAIN-SUFFIX,tiktokpangle-cdn-us.com
   - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,app-ads-services.com
   - DOMAIN-SUFFIX,googleadservices.com
   - DOMAIN-SUFFIX,googletagservices.com
   - DOMAIN-SUFFIX,google-analytics.com
