@@ -220,6 +220,7 @@ DOMAIN-SUFFIX,hightouch-events.com
 DOMAIN,sgtm-prod-985009374134.us-central1.run.app
 
 # 友盟日志上报
+DOMAIN-SUFFIX,puata.info
 DOMAIN,cnlogs.umengcloud.com
 DOMAIN,log.umsns.com
 DOMAIN,ulogs.umengcloud.com
