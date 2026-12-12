@@ -1,6 +1,4 @@
 payload:
-  - PROCESS-NAME,com.openai.chatgpt
-  - PROCESS-NAME,com.microsoft.copilot
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chat.com
