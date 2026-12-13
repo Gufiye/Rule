@@ -5,6 +5,7 @@
 
 # 核心
 DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
