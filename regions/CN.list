@@ -116,6 +116,12 @@ DOMAIN-SUFFIX,mijia.tech
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,zijieapi.com
 
+# 拼多多
+DOMAIN-SUFFIX,pinduoduo.com
+
+# Bilibili
+DOMAIN-SUFFIX,bilivideo.com
+
 # 哈德教育
 DOMAIN-SUFFIX,hadecj.com
 DOMAIN-SUFFIX,hadezk.com
