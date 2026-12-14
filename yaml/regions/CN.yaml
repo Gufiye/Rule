@@ -104,6 +104,7 @@ payload:
   - DOMAIN-SUFFIX,gvt2-cn.com
   - DOMAIN,connectivitycheck.gstatic.com
   - DOMAIN,time.android.com
+  - DOMAIN-SUFFIX,pool.ntp.org
   - DOMAIN-SUFFIX,bsbravetroops.com
   - IP-CIDR,172.65.64.216/32,no-resolve
   - IP-CIDR,172.65.64.217/32,no-resolve

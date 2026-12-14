@@ -18,4 +18,3 @@ payload:
   - IP-CIDR,13.32.99.26/32,no-resolve
   - IP-CIDR,13.32.99.44/32,no-resolve
   - IP-CIDR,13.32.99.78/32,no-resolve
-  - DOMAIN-SUFFIX,pool.ntp.org
