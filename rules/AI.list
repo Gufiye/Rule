@@ -66,6 +66,7 @@ DOMAIN-SUFFIX,designerapp.officeapps.live.com
 DOMAIN-SUFFIX,trouter.skype.com
 DOMAIN,teams.microsoft.com
 DOMAIN,graph.microsoft.com
+DOMAIN,titles.prod.mos.microsoft.com
 
 # Perplexity
 DOMAIN-SUFFIX,perplexity.ai
