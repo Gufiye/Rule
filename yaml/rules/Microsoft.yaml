@@ -33,6 +33,7 @@ payload:
   - DOMAIN-SUFFIX,static.microsoft
   - DOMAIN-SUFFIX,trouter.skype.com
   - DOMAIN,config.edge.skype.com
+  - DOMAIN,api.asm.skype.com
   - DOMAIN-SUFFIX,outlook.com
   - DOMAIN-SUFFIX,hotmail.com
   - DOMAIN,gateway-outlook.bingviz.com
