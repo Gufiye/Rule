@@ -43,6 +43,7 @@ DOMAIN-SUFFIX,docs.live.net
 DOMAIN-SUFFIX,static.microsoft
 DOMAIN-SUFFIX,trouter.skype.com
 DOMAIN,config.edge.skype.com
+DOMAIN,api.asm.skype.com
 
 # 邮箱
 DOMAIN-SUFFIX,outlook.com
