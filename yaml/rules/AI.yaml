@@ -57,9 +57,13 @@ payload:
   - DOMAIN-SUFFIX,bing.com
   - DOMAIN-SUFFIX,bing.net
   - DOMAIN-SUFFIX,msn.com
+  - DOMAIN-SUFFIX,msauth.net
+  - DOMAIN-SUFFIX,msftauth.net
   - DOMAIN,api.microsoftapp.net
   - DOMAIN,gateway.bingviz.microsoft.net
   - DOMAIN,gateway.bingviz.microsoftapp.net
   - DOMAIN,odc.officeapps.live.com
+  - DOMAIN,login.live.com
+  - DOMAIN,login.microsoftonline.com
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,fscdn.eppo.cloud
