@@ -55,8 +55,6 @@ payload:
   - DOMAIN-SUFFIX,substrate.office.com
   - DOMAIN-SUFFIX,designerapp.officeapps.live.com
   - DOMAIN-SUFFIX,trouter.skype.com
-  - DOMAIN,teams.microsoft.com
-  - DOMAIN,graph.microsoft.com
   - DOMAIN,titles.prod.mos.microsoft.com
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,fscdn.eppo.cloud
