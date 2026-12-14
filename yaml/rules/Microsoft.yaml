@@ -42,6 +42,7 @@ payload:
   - DOMAIN-SUFFIX,virtualearth.net
   - DOMAIN-SUFFIX,s-microsoft.com
   - DOMAIN-SUFFIX,microsoftestore.com.hk
+  - DOMAIN,img-s-msn-com.akamaized.net
   - DOMAIN-SUFFIX,azure.com
   - DOMAIN-SUFFIX,watcab01.blob.core.windows.net
   - DOMAIN-SUFFIX,service.signalr.net
