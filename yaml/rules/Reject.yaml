@@ -10,6 +10,7 @@ payload:
   - DOMAIN-SUFFIX,app-measurement.com
   - DOMAIN,imasdk.googleapis.com
   - DOMAIN-SUFFIX,appsflyersdk.com
+  - DOMAIN-SUFFIX,appsers.com
   - DOMAIN-SUFFIX,adjust.com
   - DOMAIN-SUFFIX,adjust.io
   - DOMAIN-SUFFIX,confiant-integrations.net
