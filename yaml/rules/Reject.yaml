@@ -160,6 +160,8 @@ payload:
   - DOMAIN,octopus.data.adobedc.net
   - DOMAIN-SUFFIX,statisticslinks.com
   - DOMAIN-SUFFIX,birdgesdk.com
+  - DOMAIN,apmplus.volces.com
+  - DOMAIN,log.zijieapi.com
   - DOMAIN-SUFFIX,mmstat.com
   - DOMAIN-SUFFIX,tanx.com
   - DOMAIN,adsmetadata.mobileadexchange.net
