@@ -190,3 +190,4 @@ payload:
   - DOMAIN,cdn.usefathom.com
   - DOMAIN,logx.optimizely.com
   - DOMAIN-SUFFIX,in.appcenter.ms
+  - DOMAIN,o4506106988134400.ingest.us.sentry.io
