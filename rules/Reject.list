@@ -229,6 +229,7 @@ DOMAIN,ulogs.umengcloud.com
 
 # Adobe 标签管理（DTM 统计/营销标签）
 DOMAIN-SUFFIX,adobedtm.com
+DOMAIN-SUFFIX,adobe-campaign.com
 DOMAIN,octopus.data.adobedc.net
 
 # 酷安广告/统计 SDK（2026-11-12 FlClash 截图，试拦、已拦月余；2026-12-17 加字节 APM/日志上报）
