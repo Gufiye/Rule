@@ -14,7 +14,6 @@ payload:
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
   - DOMAIN-SUFFIX,host.livekit.cloud
   - DOMAIN-SUFFIX,turn.livekit.cloud
-  - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,openai.com.cdn.cloudflare.net
   - DOMAIN,openaicom.imgix.net
   - DOMAIN,production-openaicom-storage.azureedge.net
