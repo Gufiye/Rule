@@ -195,3 +195,5 @@ payload:
   - DOMAIN-SUFFIX,in.appcenter.ms
   - DOMAIN,o4506106988134400.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
+  - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,browser-intake-us5-datadoghq.com
