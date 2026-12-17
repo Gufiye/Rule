@@ -56,7 +56,7 @@ DOMAIN-SUFFIX,fundsupermart.com
 DOMAIN-SUFFIX,fsm.global
 
 # =========================
-# 国内银行
+# 国内银行及境外金融（Wise/IBKR/uSMART 在此）
 # =========================
 # 兴业银行
 DOMAIN-SUFFIX,cib.com.cn
@@ -70,7 +70,7 @@ DOMAIN-KEYWORD,abchina
 # Wise
 DOMAIN-SUFFIX,wise.com
 
-# IBKR
+# IBKR（tipranks.com 为实测关联域名，非 IBKR 自有）
 DOMAIN-SUFFIX,tipranks.com
 DOMAIN-SUFFIX,mcgw1.ibllc.com.cn
 DOMAIN-SUFFIX,mcgw1-hb1.ibllc.com.cn
@@ -84,7 +84,7 @@ IP-CIDR,192.168.0.0/16,no-resolve
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,172.16.0.0/12,no-resolve
 
-# 硬件厂商
+# 硬件厂商及以下杂项（抖音/拼多多/Bilibili/教育/推送等各组）
 # NVIDIA
 DOMAIN-SUFFIX,nvidia.com
 DOMAIN-SUFFIX,nvidia.cn
@@ -112,7 +112,7 @@ DOMAIN-SUFFIX,beeesim.com
 # 米家
 DOMAIN-SUFFIX,mijia.tech
 
-# 抖音
+# 抖音（只收 SDK 域名，无 douyin.com 本体）
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,zijieapi.com
 
@@ -167,7 +167,7 @@ DOMAIN-SUFFIX,fengkongcloud.com
 DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,id6.me
 
-# Google
+# Google 国内服务（pool.ntp.org 为 NTP 服务，非 Google 自有）
 DOMAIN-SUFFIX,gvt1-cn.com
 DOMAIN-SUFFIX,gvt2-cn.com
 DOMAIN,connectivitycheck.gstatic.com
@@ -177,6 +177,6 @@ DOMAIN-SUFFIX,pool.ntp.org
 # 博时基金
 DOMAIN-SUFFIX,bsbravetroops.com
 
-# WeChat
+# WeChat（裸 IP，来源待复核）
 IP-CIDR,172.65.64.216/32,no-resolve
 IP-CIDR,172.65.64.217/32,no-resolve
