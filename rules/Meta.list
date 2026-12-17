@@ -1,4 +1,4 @@
-# > Meta / Facebook / Instagram / WhatsApp / Threads
+# > Meta / Facebook / Instagram / WhatsApp / Threads / Muse / Oculus
 
 # Facebook
 DOMAIN-SUFFIX,facebook.com
@@ -49,7 +49,7 @@ DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,oculusvr.com
 DOMAIN-SUFFIX,ocul.us
 
-# Ip集
+# IP 集（实测 IP 集，含 AWS 段，非全为 Meta 自有段）
 IP-CIDR,108.168.176.192/26,no-resolve
 IP-CIDR,108.168.177.0/27,no-resolve
 IP-CIDR,108.168.180.96/27,no-resolve
