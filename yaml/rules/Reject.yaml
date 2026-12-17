@@ -204,3 +204,4 @@ payload:
   - DOMAIN,metricreceiver.cellrebel.com
   - DOMAIN,clickstream-data.srcgsre.com
   - DOMAIN,mobile-data.onetrust.io
+  - DOMAIN,e.customeriomail.com
