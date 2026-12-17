@@ -1,10 +1,11 @@
 # NAME: Microsoft（手搓版）
-# 替代上游：blackmatrix7 Microsoft（670 条→37 条）
-# 扔掉：4 个 KEYWORD、Skype/Cortana/Wunderlist/IE/WP 等僵尸产品、108 个 .cn、bing 仿冒、
+# 替代上游：blackmatrix7 Microsoft，手搓精简；上游已于2026-10-27归档停更
+# 扔掉：4 个 KEYWORD、Cortana/Wunderlist/IE/WP 等僵尸产品、.cn 长尾、bing 仿冒、
+# Skype 只保留实测三条（trouter/config.edge/api.asm，见 Office 组）
 #       Akamai CDN 别名、游戏长尾、区域变体、PROCESS-NAME
-# Azure 只留 azure.com 门户：windows.net/cloudapp.net/azurewebsites.net 等 PaaS 上有第三方托管，大包围误伤
+# Azure 不大包围：windows.net/cloudapp.net/azurewebsites.net 等 PaaS 上有第三方托管，只收 azure.com 门户 + 实测 PaaS 精确域（见 Azure 组）
 
-# 账号与认证
+# 账号与认证（含 Office 入口 office.com/office365.com/microsoft365.com）
 DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,microsoftusercontent.com
@@ -45,7 +46,7 @@ DOMAIN-SUFFIX,trouter.skype.com
 DOMAIN,config.edge.skype.com
 DOMAIN,api.asm.skype.com
 
-# 邮箱
+# 邮箱（gateway-outlook.bingviz.com 为实测条目，来源待复核）
 DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,hotmail.com
 DOMAIN,gateway-outlook.bingviz.com
@@ -59,7 +60,7 @@ DOMAIN-SUFFIX,s-microsoft.com
 DOMAIN-SUFFIX,microsoftestore.com.hk
 DOMAIN,img-s-msn-com.akamaized.net
 
-# Azure（只留门户）
+# Azure（门户 + 实测 PaaS 精确域）
 DOMAIN-SUFFIX,azure.com
 DOMAIN-SUFFIX,watcab01.blob.core.windows.net
 DOMAIN-SUFFIX,service.signalr.net
