@@ -1,5 +1,5 @@
 # Spotify（手搓版）
-# 替代上游：blackmatrix7 Spotify（30 条→12 条）
+# 替代上游：blackmatrix7 Spotify，手搓精简；上游已于2026-10-27归档停更
 
 DOMAIN-SUFFIX,spotify.com
 DOMAIN-SUFFIX,scdn.co
