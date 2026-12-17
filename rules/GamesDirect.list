@@ -1,7 +1,7 @@
-# 🎮 游戏直连（SteamCN 上游 17 条原样收编 + Steam/Epic/EA 下载与反作弊）
+# 🎮 游戏直连（SteamCN 国服 CDN + Steam/Epic/EA 下载与反作弊，手搓）
 # 新 CDN 节点出现后按实测抓包再加
 
-# SteamCN：蒸汽平台/完美世界国服 CDN（上游原样收编）
+# SteamCN：蒸汽平台/完美世界国服 CDN（上游收编后混有后加实测条目，如 xz.pphimalayanrt.com、wmsjsteam.com）
 DOMAIN-SUFFIX,steam.clngaa.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcontent.com
@@ -30,5 +30,5 @@ DOMAIN-SUFFIX,eac-cdn.com
 DOMAIN-SUFFIX,origin-a.akamaihd.net
 DOMAIN-SUFFIX,eaassets-a.akamaihd.net
 
-# Moonlight 串流（香港家宽主机，2026-11-08）
+# Moonlight 串流（香港家宽主机，2026-11-08；家宽 IP 可能已变，待复核）
 IP-CIDR,123.202.90.94/32,no-resolve
