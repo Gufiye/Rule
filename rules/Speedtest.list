@@ -1,5 +1,6 @@
 # NAME: Speedtest（手搓版）
-# 替代上游：blackmatrix7 Speedtest（8 条→4 条）
+# 替代上游：blackmatrix7 Speedtest，手搓精简；上游已于2026-10-27归档停更
+# 首组为各家测速入口：speedtest.net/ooklaserver.net（Ookla）、fast.com（Netflix）、speed.cloudflare.com（Cloudflare）
 # 扔掉：DOMAIN-KEYWORD,speedtest、speedtestcustom.com（企业定制）、speed.dler.io、speedtest.co（野鸡）
 # ooklaserver.net 保留：speedtest.net 实际测速流量走 Ookla 自家服务器，不收测出来是假成绩
 DOMAIN-SUFFIX,speedtest.net
@@ -23,7 +24,7 @@ DOMAIN-SUFFIX,online.sh.cn
 DOMAIN-SUFFIX,hkspeedtest.com
 DOMAIN-SUFFIX,hkspeedtest.netvigator.com
 
-# 美国测速服务器（Speedtest App 实测：自动选中的 LA 服务器，不收进来会走美国组代理，数据是混的）
+# 美国测速服务器（Speedtest App 实测：自动选中的 LA 服务器，不收进来会走美国组代理，数据是混的；melbicom.net、perfectip.net 归属待复核）
 DOMAIN-SUFFIX,speedtest.windstream.net
 DOMAIN-SUFFIX,speedtest.frontier.com
 DOMAIN-SUFFIX,melbicom.net
@@ -33,6 +34,6 @@ DOMAIN-SUFFIX,speedtest.la3eq.fdcservers.net
 DOMAIN-SUFFIX,la.speedtest.clouvider.net
 DOMAIN-SUFFIX,speedtest.lax1.nitelusa.net
 
-# 韩国测速服务器（Speedtest App 实测：:8080 测量流量）
+# 韩国测速服务器（Speedtest App 实测：:8080 测量流量；speedtest.gslnetworks.com 非 .kr 域名，归属待复核）
 DOMAIN-SUFFIX,speedtest.moack.co.kr
 DOMAIN-SUFFIX,speedtest.gslnetworks.com
