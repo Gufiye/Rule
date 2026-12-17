@@ -1,7 +1,7 @@
 # NAME: Apple（手搓版）
-# 替代上游：blackmatrix7 Apple（1593 条→27 条）
+# 替代上游：blackmatrix7 Apple，手搓精简；上游已于2026-10-27归档停更
 # 上游掺水：181 个 beats 假货店、65 个仿冒/钓鱼域名、营销/僵尸收购、KEYWORD 误杀、PROCESS-NAME 无用
-# 拒绝采纳 review 的 akadns.net（一把梭会劫持 Akamai 共用 DNS 下别家流量）
+# 拒绝采纳 review 的 akadns.net 整后缀（一把梭会劫持 Akamai 共用 DNS 下别家流量）；只收 push-apple.com.akadns.net 精确关键词（见推送组）
 
 # 核心
 DOMAIN-SUFFIX,apple.com
