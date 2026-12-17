@@ -197,3 +197,10 @@ payload:
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,browser-intake-us5-datadoghq.com
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,segment.com
+  - DOMAIN-SUFFIX,posthog.com
+  - DOMAIN,yk-ssp.ad.youku.com
+  - DOMAIN,metricreceiver.cellrebel.com
+  - DOMAIN,clickstream-data.srcgsre.com
+  - DOMAIN,mobile-data.onetrust.io
