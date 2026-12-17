@@ -17,7 +17,6 @@ DOMAIN-SUFFIX,20000170l4s.my-imcloud.com
 DOMAIN-SUFFIX,1400001456l4c.my-imcloud.com
 DOMAIN-SUFFIX,1251001049.trtcube-license.cn
 
-
 # IP 精确匹配
 # IP 1.X.X.X(3条)
 IP-CIDR,1.14.242.49/32,no-resolve
@@ -297,8 +296,6 @@ IP-CIDR,223.109.206.218/32,no-resolve
 IP-CIDR,223.109.212.141/32,no-resolve
 IP-CIDR,223.109.212.142/32,no-resolve
 IP-CIDR,223.109.212.254/32,no-resolve
-
-
 
 # IP 国内接入点（标注：国内段，2026-11-06 用户要求一并入表）(16条)
 IP-CIDR,49.51.77.161/32,no-resolve
