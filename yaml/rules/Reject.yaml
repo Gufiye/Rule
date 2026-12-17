@@ -157,6 +157,7 @@ payload:
   - DOMAIN,log.umsns.com
   - DOMAIN,ulogs.umengcloud.com
   - DOMAIN-SUFFIX,adobedtm.com
+  - DOMAIN-SUFFIX,adobe-campaign.com
   - DOMAIN,octopus.data.adobedc.net
   - DOMAIN-SUFFIX,statisticslinks.com
   - DOMAIN-SUFFIX,birdgesdk.com
