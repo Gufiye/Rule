@@ -1,5 +1,5 @@
 # NAME: FCM（手搓版）
-# 替代上游：blackmatrix7 GoogleFCM（41 条→30 条）
+# 替代上游：blackmatrix7 GoogleFCM，手搓精简；上游已于2026-10-27归档停更
 # 警告：必须走 DIRECT（📢 FCM 分组），勿并入 Google 分组
 # FCM 是手机推送生命线，mtalk TCP 5228 长连接，IP 尾号 .188 为 Google 硬编码保底
 
