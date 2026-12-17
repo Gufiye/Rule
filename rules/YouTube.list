@@ -1,5 +1,5 @@
 # YouTube（手搓版）
-# 替代上游：ACL4SSR YouTube（14 条→9 条）
+# 替代上游：ACL4SSR YouTube，手搓精简
 
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtubegaming.com
