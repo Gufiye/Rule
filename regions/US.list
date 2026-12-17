@@ -40,7 +40,7 @@ DOMAIN-SUFFIX,interactivebrokers.com
 DOMAIN-SUFFIX,ibllc.com
 DOMAIN,www.clientam.com
 
-# Twitch
+# Twitch（cloudfront.net 一条为内容 CDN 精确钉）
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,live-video.net
@@ -50,7 +50,7 @@ DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN,d1ndex63qxojbr.cloudfront.net
 
-# Notion
+# Notion（故意收窄：只收 www.notion.so 与更新子域，不收 notion.so 本体）
 DOMAIN-SUFFIX,www.notion.so
 DOMAIN-SUFFIX,mg.updates.notion.com
 
