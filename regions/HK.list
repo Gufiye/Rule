@@ -7,6 +7,9 @@ DOMAIN,o4509003707842560.ingest.us.sentry.io
 
 # Duolingo
 DOMAIN-SUFFIX,duolingo.com
+DOMAIN,d1vq87e9lcf771.cloudfront.net
+DOMAIN,d3gq3s1iyyx31w.cloudfront.net
+DOMAIN,d2pur3iezf4d1j.cloudfront.net
 
 # Discord
 DOMAIN-SUFFIX,discord.com
