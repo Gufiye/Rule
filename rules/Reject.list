@@ -284,5 +284,6 @@ DOMAIN,logx.optimizely.com
 # Microsoft 遥测（2026-12-07 FlClash 截图）
 DOMAIN-SUFFIX,in.appcenter.ms
 
-# Duolingo 报错上报（Sentry，2026-12-17 FlClash 截图）
+# Sentry 报错上报（2026-12-17 FlClash 截图）
 DOMAIN,o4506106988134400.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
