@@ -1,11 +1,11 @@
 # Reject 拦截名单（广告/追踪域名，指向 REJECT）
 
-# Pangle 广告 SDK（字节跳动）
+# Pangle 广告 SDK（字节跳动；Pangle/穿山甲另散见下方国际版/酷安/养基宝等组）
 DOMAIN-SUFFIX,tiktokpangle.us
 DOMAIN-SUFFIX,tiktokpangle-b.us
 DOMAIN-SUFFIX,tiktokpangle-cdn-us.com
 
-# Google 广告 SDK（源自 Google.list「广告 SDK（App 内嵌）」组，原条目保留）
+# Google 广告 SDK（Google.list 广告 SDK 组只剩 googletagmanager.com，广告域名集中拦在此）
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,googleadservices.com
@@ -14,7 +14,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,app-measurement.com
 DOMAIN,imasdk.googleapis.com
 
-# AppsFlyer 归因 SDK（源自 Futu/CN/CN-final 各 App 分组，原条目保留）
+# AppsFlyer 归因 SDK（af-sdk.com 在下方「广告网络/验证」组）
 DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,appsers.com
 
@@ -23,7 +23,7 @@ DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adjust.io
 DOMAIN-SUFFIX,confiant-integrations.net
 
-# Wise 统计/营销 SDK（源自 CN.list Wise 组，原条目保留）
+# Wise 实测统计/营销 SDK（braze.com 本体在下方「广告网络/验证」组）
 DOMAIN-SUFFIX,sdk.fra-01.braze.eu
 DOMAIN-SUFFIX,singular.net
 DOMAIN-SUFFIX,api.mixpanel.com
@@ -45,7 +45,7 @@ DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,pangle.io
 DOMAIN-SUFFIX,pangle-b.io
 
-# 广告网络/验证（监控漏网，2026-11-03）
+# 广告网络/验证（监控漏网，2026-11-03；含 AppsFlyer 的 af-sdk.com、Braze 本体）
 DOMAIN-SUFFIX,af-sdk.com
 DOMAIN-SUFFIX,applovin.com
 DOMAIN-SUFFIX,applvn.com
@@ -54,7 +54,7 @@ DOMAIN-SUFFIX,adnxs.com
 DOMAIN-SUFFIX,adsafeprotected.com
 DOMAIN-SUFFIX,braze.com
 
-# 国内广告/追踪（监控漏网，2026-11-03）
+# 国内广告/追踪（监控漏网，2026-11-03；含非国内的 ads-twitter.com）
 DOMAIN-SUFFIX,shenshiads.com
 DOMAIN-SUFFIX,metricslinks.com
 DOMAIN-SUFFIX,ads-twitter.com
@@ -88,7 +88,7 @@ DOMAIN,guanggao-prod.cn-shanghai.log.aliyuncs.com
 # 三星广告测量（Galaxy 商店实测，2026-11-03）
 DOMAIN-SUFFIX,ad-survey.com
 
-# 百度贴吧（2026-11-04）
+# 百度贴吧（2026-11-04；含两条 yy.com 日志域名；百度另散见下方多组）
 DOMAIN-SUFFIX,mobads.baidu.com
 DOMAIN-SUFFIX,xdplt.com
 DOMAIN,als.baidu.com
@@ -97,7 +97,7 @@ DOMAIN,mobads-logs.baidu.com
 DOMAIN,nsclick.baidu.com
 DOMAIN,union-dracoapi.yy.com
 
-# 知乎（2026-11-04）
+# 知乎实测（2026-11-04，组名为来源标记，组内无知乎域名）
 DOMAIN-SUFFIX,volceapplog.com
 DOMAIN,im-x.jd.com
 DOMAIN,umengacs.m.taobao.com
@@ -147,7 +147,7 @@ DOMAIN,h-adashx.ut.taobao.com
 DOMAIN,adashx.m.taobao.com
 DOMAIN,px.ucweb.com
 
-# 小红书（2026-11-05 用户改口要拦）
+# 小红书（2026-11-05 用户改口要拦；xhscdn 广告另见下方 AGH 补强二组）
 DOMAIN,ads-img-al.xhscdn.com
 DOMAIN,ads-img-bak.xhscdn.com
 DOMAIN,ads-video-al.xhscdn.com
@@ -184,7 +184,7 @@ DOMAIN,mapi.m.jd.com
 # 百度广告补漏（2026-11-05 贴吧截图）
 DOMAIN,ada.baidu.com
 
-# AGH 未定性域名补录（2026-11-06）
+# AGH 未定性域名补录（2026-11-06，至今未定性、已拦月余）
 DOMAIN,qchannel03.cn
 
 # Mintegral 广告 SDK（2026-11-06 OP.GG 截图）
@@ -202,7 +202,7 @@ DOMAIN-SUFFIX,szbdyd.com
 DOMAIN-SUFFIX,mountaintoys.cn
 DOMAIN-SUFFIX,nexusedgeio.com
 
-# 三星 Ureca（2026-11-07/11-12 Galaxy Store 截图、11-13 DNS 日报，试拦）
+# 三星 Ureca（2026-11-07/11-12 Galaxy Store 截图、11-13 DNS 日报，试拦、已拦月余）
 DOMAIN,ureca-evo.ureca-lab.com
 DOMAIN,cn-ureca.galaxyappstore.com
 DOMAIN,news.ureca-lab.com
@@ -231,7 +231,7 @@ DOMAIN,ulogs.umengcloud.com
 DOMAIN-SUFFIX,adobedtm.com
 DOMAIN,octopus.data.adobedc.net
 
-# 酷安广告/统计 SDK（2026-11-12 FlClash 截图，试拦）
+# 酷安广告/统计 SDK（2026-11-12 FlClash 截图，试拦、已拦月余）
 DOMAIN-SUFFIX,statisticslinks.com
 DOMAIN-SUFFIX,birdgesdk.com
 
@@ -250,7 +250,7 @@ DOMAIN-SUFFIX,amazon-adsystem.com
 # 尼尔森收视测量（2026-12-04 Twitch 截图）
 DOMAIN-SUFFIX,imrworldwide.com
 
-# 广告归因/测量（2026-12-07 自查移入）
+# 广告归因/测量（2026-12-07 自查移入；c-hsbc.lytics.io 为汇丰分析域名，与 CN.list HSBC 组直连口径不同）
 DOMAIN-SUFFIX,match.adsrvr.org
 DOMAIN-SUFFIX,sp.analytics.yahoo.com
 DOMAIN-SUFFIX,c-hsbc.lytics.io
