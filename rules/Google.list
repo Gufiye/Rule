@@ -1,5 +1,5 @@
 # NAME: Google（手搓版）
-# 替代上游：blackmatrix7 Google（701 条→38 条）
+# 替代上游：blackmatrix7 Google，手搓精简；上游已于2026-10-27归档停更
 # 约定：Google 生态必须同组同出口 IP（含 Gemini/Antigravity，勿拆分到 AI 分组）
 # FCM 推送走 📢 FCM 分组（DIRECT），不在此列
 
@@ -57,7 +57,6 @@ DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,appspot.com
 
-
 # 旗下产品
 DOMAIN-SUFFIX,waze.com
 DOMAIN-SUFFIX,nest.com
@@ -68,7 +67,7 @@ DOMAIN-SUFFIX,deepmind.com
 # Google Voice
 DOMAIN-SUFFIX,voice.telephony.goog
 
-# 广告 SDK（App 内嵌）
+# 广告 SDK（App 内嵌；只剩 googletagmanager.com，其余广告域名在 Reject.list）
 DOMAIN-SUFFIX,googletagmanager.com
 
 # Google IP 段（直连 IP、无域名时命中）
