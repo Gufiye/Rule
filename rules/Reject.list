@@ -284,7 +284,8 @@ DOMAIN,logx.optimizely.com
 # Microsoft 遥测（2026-12-07 FlClash 截图）
 DOMAIN-SUFFIX,in.appcenter.ms
 
-# Sentry/Datadog 报错与监控上报（2026-12-17）
+# Sentry/Datadog/New Relic 报错与监控上报（2026-12-17；2026-12-18 加 nr-data.net）
+DOMAIN-SUFFIX,nr-data.net
 DOMAIN,o4506106988134400.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,browser-intake-datadoghq.com
