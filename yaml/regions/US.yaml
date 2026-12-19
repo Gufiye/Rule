@@ -43,4 +43,6 @@ payload:
   - DOMAIN,d1ndex63qxojbr.cloudfront.net
   - DOMAIN-SUFFIX,www.notion.so
   - DOMAIN-SUFFIX,mg.updates.notion.com
+  - DOMAIN-SUFFIX,tailscale.com
+  - DOMAIN-SUFFIX,tailscale.io
   - DOMAIN-SUFFIX,us
