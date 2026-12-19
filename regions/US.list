@@ -54,5 +54,9 @@ DOMAIN,d1ndex63qxojbr.cloudfront.net
 DOMAIN-SUFFIX,www.notion.so
 DOMAIN-SUFFIX,mg.updates.notion.com
 
+# Tailscale（控制面直连超时，走美国；ts.net 与 100.64.0.0/10 在 CN 直连进隧道）
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+
 # 美国域名
 DOMAIN-SUFFIX,us
