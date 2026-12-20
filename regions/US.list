@@ -50,8 +50,10 @@ DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN,d1ndex63qxojbr.cloudfront.net
 
-# Notion（故意收窄：只收 www.notion.so 与更新子域，不收 notion.so 本体）
+# Notion（收窄：www.notion.so、app/identity 子域与更新子域，不收 notion.so 本体）
 DOMAIN-SUFFIX,www.notion.so
+DOMAIN-SUFFIX,app.notion.com
+DOMAIN-SUFFIX,identity.notion.com
 DOMAIN-SUFFIX,mg.updates.notion.com
 
 # Tailscale（控制面直连超时，走美国；ts.net 与 100.64.0.0/10 在 CN 直连进隧道）
