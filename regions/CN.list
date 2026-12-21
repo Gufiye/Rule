@@ -169,9 +169,9 @@ DOMAIN-SUFFIX,id6.me
 # Google 国内服务（pool.ntp.org 为 NTP 服务，非 Google 自有）
 DOMAIN-SUFFIX,gvt1-cn.com
 DOMAIN-SUFFIX,gvt2-cn.com
+DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN,connectivitycheck.gstatic.com
 DOMAIN,time.android.com
-DOMAIN-SUFFIX,pool.ntp.org
 
 # 博时基金
 DOMAIN-SUFFIX,bsbravetroops.com
