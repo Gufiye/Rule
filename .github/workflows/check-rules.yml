@@ -1,0 +1,23 @@
+name: Check .list rules
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'rules/*.list'
+      - 'regions/*.list'
+      - 'scripts/check_rules.py'
+      - '.github/workflows/check-rules.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check rule lists
+        run: python3 scripts/check_rules.py .
