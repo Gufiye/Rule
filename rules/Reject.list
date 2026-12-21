@@ -300,3 +300,7 @@ DOMAIN,metricreceiver.cellrebel.com
 DOMAIN,clickstream-data.srcgsre.com
 DOMAIN,mobile-data.onetrust.io
 DOMAIN,e.customeriomail.com
+
+# 字节系日志/实验上报（2026-12-21 FlClash 截图，snssdk.com 本体在 CN.list 直连、精确钉靠 Reject 优先命中）
+DOMAIN,abtest-ch.snssdk.com
+DOMAIN,log.snssdk.com
