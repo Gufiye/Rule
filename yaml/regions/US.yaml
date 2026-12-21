@@ -1,5 +1,6 @@
 payload:
   - DOMAIN-SUFFIX,truthsocial.com
+  - DOMAIN-SUFFIX,truthsocial.tv
   - DOMAIN-SUFFIX,cf-ipfs.com
   - DOMAIN-SUFFIX,cloudflare-dns.com
   - DOMAIN-SUFFIX,cloudflare-ipfs.com
