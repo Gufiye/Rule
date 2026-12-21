@@ -206,3 +206,5 @@ payload:
   - DOMAIN,clickstream-data.srcgsre.com
   - DOMAIN,mobile-data.onetrust.io
   - DOMAIN,e.customeriomail.com
+  - DOMAIN,abtest-ch.snssdk.com
+  - DOMAIN,log.snssdk.com
