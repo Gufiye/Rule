@@ -2,6 +2,7 @@
 
 # TruthSocial
 DOMAIN-SUFFIX,truthsocial.com
+DOMAIN-SUFFIX,truthsocial.tv
 
 # Cloudflare
 DOMAIN-SUFFIX,cf-ipfs.com
