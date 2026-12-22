@@ -307,3 +307,6 @@ DOMAIN,log.snssdk.com
 
 # eyeo 广告拦截遥测（2026-12-22 连接截图，三星浏览器上报）
 DOMAIN-SUFFIX,eyeo.com
+
+# 巨量引擎统计上报（2026-12-22 DNS 监控新口径捞出）
+DOMAIN,analytics.oceanengine.com
