@@ -24,7 +24,7 @@ DOMAIN-SUFFIX,adjust.io
 DOMAIN-SUFFIX,confiant-integrations.net
 
 # Wise 实测统计/营销 SDK（braze.com 本体在下方「广告网络/验证」组）
-DOMAIN-SUFFIX,sdk.fra-01.braze.eu
+DOMAIN,sdk.fra-01.braze.eu
 DOMAIN-SUFFIX,singular.net
 DOMAIN-SUFFIX,api.mixpanel.com
 DOMAIN,api.sprig.com
@@ -36,7 +36,7 @@ DOMAIN-SUFFIX,iads.unity3d.com
 DOMAIN,engine-data.unity3d.com
 
 # 其他广告网络（Duolingo 实测，2026-11-03）
-DOMAIN-SUFFIX,dsp-api.moloco.com
+DOMAIN,dsp-api.moloco.com
 DOMAIN-SUFFIX,rubiconproject.com
 DOMAIN-SUFFIX,vungle.com
 DOMAIN-SUFFIX,googlesyndication.com
@@ -71,7 +71,19 @@ DOMAIN-SUFFIX,e.qq.com
 # 穿山甲备用域名/商业化日志 + 友盟统计（酷安实测，2026-11-03）
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
 DOMAIN-SUFFIX,ctobsnssdk.com
-DOMAIN-SUFFIX,umeng.com
+DOMAIN,alogsus.umeng.com
+DOMAIN,alogus.umeng.com
+DOMAIN,audid.umeng.com
+DOMAIN,ccs.umeng.com
+DOMAIN,cnhtls.umeng.com
+DOMAIN,cnlogs.umeng.com
+DOMAIN,errnewlog.umeng.com
+DOMAIN,htls.umeng.com
+DOMAIN,oslogs.umeng.com
+DOMAIN,resolve.umeng.com
+DOMAIN,ucc.umeng.com
+DOMAIN,ulogs.umeng.com
+DOMAIN,utoken.umeng.com
 
 # 倍孜/1RTB 广告（养基宝实测，2026-11-03）
 DOMAIN-SUFFIX,beizi.biz
@@ -89,7 +101,7 @@ DOMAIN,guanggao-prod.cn-shanghai.log.aliyuncs.com
 DOMAIN-SUFFIX,ad-survey.com
 
 # 百度贴吧（2026-11-04；含两条 yy.com 日志域名；百度另散见下方多组）
-DOMAIN-SUFFIX,mobads.baidu.com
+DOMAIN,mobads.baidu.com
 DOMAIN-SUFFIX,xdplt.com
 DOMAIN,als.baidu.com
 DOMAIN,cloud-log.yy.com
@@ -184,14 +196,11 @@ DOMAIN,mapi.m.jd.com
 # 百度广告补漏（2026-11-05 贴吧截图）
 DOMAIN,ada.baidu.com
 
-# AGH 未定性域名补录（2026-11-06，至今未定性、已拦月余）
+# QuestMobile 移动数据分析（2026-11-06 定性纯统计）
 DOMAIN,qchannel03.cn
 
 # Mintegral 广告 SDK（2026-11-06 OP.GG 截图）
 DOMAIN,pok.mintegral.net
-
-# 云元数据探测
-DOMAIN,metadata.google.internal
 
 # Bilibili PCDN（2026-11-07，拦 PCDN 强制回落正规 CDN）
 DOMAIN-WILDCARD,*pcdn*.biliapi.net
@@ -254,9 +263,9 @@ DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,imrworldwide.com
 
 # 广告归因/测量（2026-12-07 自查移入；c-hsbc.lytics.io 为汇丰分析域名，与 CN.list HSBC 组直连口径不同）
-DOMAIN-SUFFIX,match.adsrvr.org
-DOMAIN-SUFFIX,sp.analytics.yahoo.com
-DOMAIN-SUFFIX,c-hsbc.lytics.io
+DOMAIN,match.adsrvr.org
+DOMAIN,sp.analytics.yahoo.com
+DOMAIN,c-hsbc.lytics.io
 DOMAIN-SUFFIX,gsght.com
 DOMAIN-SUFFIX,cdn.cookielaw.org
 DOMAIN-SUFFIX,sc-static.net
@@ -268,11 +277,11 @@ DOMAIN,alb.reddit.com
 DOMAIN,analytics.tiktok.com
 
 # Tealium 数据采集（2026-12-07 自查移入）
-DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
-DOMAIN-SUFFIX,visitor-service-ap-northeast-1.tealiumiq.com
-DOMAIN-SUFFIX,collect-ap-east-1.tealiumiq.com
-DOMAIN-SUFFIX,collect-ap-northeast-1.tealiumiq.com
-DOMAIN-SUFFIX,datacloud.tealiumiq.com
+DOMAIN,visitor-service-ap-east-1.tealiumiq.com
+DOMAIN,visitor-service-ap-northeast-1.tealiumiq.com
+DOMAIN,collect-ap-east-1.tealiumiq.com
+DOMAIN,collect-ap-northeast-1.tealiumiq.com
+DOMAIN,datacloud.tealiumiq.com
 
 # 网站分析/遥测（2026-12-07 自查移入）
 DOMAIN-SUFFIX,cloudflareinsights.com
@@ -292,9 +301,10 @@ DOMAIN,browser-intake-datadoghq.com
 DOMAIN,browser-intake-us5-datadoghq.com
 
 # 产品分析/测量上报（2026-12-17 DNS 监控）
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,segment.com
-DOMAIN-SUFFIX,posthog.com
+DOMAIN,api.segment.io
+DOMAIN,cdn.segment.com
+DOMAIN,us.i.posthog.com
+DOMAIN,us-assets.i.posthog.com
 DOMAIN,yk-ssp.ad.youku.com
 DOMAIN,metricreceiver.cellrebel.com
 DOMAIN,clickstream-data.srcgsre.com
@@ -306,7 +316,7 @@ DOMAIN,abtest-ch.snssdk.com
 DOMAIN,log.snssdk.com
 
 # eyeo 广告拦截遥测（2026-12-22 连接截图，三星浏览器上报）
-DOMAIN-SUFFIX,eyeo.com
+DOMAIN,samsung.telemetry.eyeo.com
 
 # 巨量引擎统计上报（2026-12-22 DNS 监控新口径捞出）
 DOMAIN,analytics.oceanengine.com
