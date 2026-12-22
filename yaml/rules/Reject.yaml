@@ -14,7 +14,7 @@ payload:
   - DOMAIN-SUFFIX,adjust.com
   - DOMAIN-SUFFIX,adjust.io
   - DOMAIN-SUFFIX,confiant-integrations.net
-  - DOMAIN-SUFFIX,sdk.fra-01.braze.eu
+  - DOMAIN,sdk.fra-01.braze.eu
   - DOMAIN-SUFFIX,singular.net
   - DOMAIN-SUFFIX,api.mixpanel.com
   - DOMAIN,api.sprig.com
@@ -22,7 +22,7 @@ payload:
   - DOMAIN-SUFFIX,mediation.unity3d.com
   - DOMAIN-SUFFIX,iads.unity3d.com
   - DOMAIN,engine-data.unity3d.com
-  - DOMAIN-SUFFIX,dsp-api.moloco.com
+  - DOMAIN,dsp-api.moloco.com
   - DOMAIN-SUFFIX,rubiconproject.com
   - DOMAIN-SUFFIX,vungle.com
   - DOMAIN-SUFFIX,googlesyndication.com
@@ -47,7 +47,19 @@ payload:
   - DOMAIN-SUFFIX,e.qq.com
   - DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
   - DOMAIN-SUFFIX,ctobsnssdk.com
-  - DOMAIN-SUFFIX,umeng.com
+  - DOMAIN,alogsus.umeng.com
+  - DOMAIN,alogus.umeng.com
+  - DOMAIN,audid.umeng.com
+  - DOMAIN,ccs.umeng.com
+  - DOMAIN,cnhtls.umeng.com
+  - DOMAIN,cnlogs.umeng.com
+  - DOMAIN,errnewlog.umeng.com
+  - DOMAIN,htls.umeng.com
+  - DOMAIN,oslogs.umeng.com
+  - DOMAIN,resolve.umeng.com
+  - DOMAIN,ucc.umeng.com
+  - DOMAIN,ulogs.umeng.com
+  - DOMAIN,utoken.umeng.com
   - DOMAIN-SUFFIX,beizi.biz
   - DOMAIN-SUFFIX,1rtb.net
   - DOMAIN-SUFFIX,sigmob.cn
@@ -57,7 +69,7 @@ payload:
   - DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
   - DOMAIN,guanggao-prod.cn-shanghai.log.aliyuncs.com
   - DOMAIN-SUFFIX,ad-survey.com
-  - DOMAIN-SUFFIX,mobads.baidu.com
+  - DOMAIN,mobads.baidu.com
   - DOMAIN-SUFFIX,xdplt.com
   - DOMAIN,als.baidu.com
   - DOMAIN,cloud-log.yy.com
@@ -135,7 +147,6 @@ payload:
   - DOMAIN,ada.baidu.com
   - DOMAIN,qchannel03.cn
   - DOMAIN,pok.mintegral.net
-  - DOMAIN,metadata.google.internal
   - DOMAIN-WILDCARD,*pcdn*.biliapi.net
   - DOMAIN-SUFFIX,mcdn.bilivideo.cn
   - DOMAIN-SUFFIX,mcdn.bilivideo.com
@@ -170,9 +181,9 @@ payload:
   - DOMAIN,infoevent.startappservice.com
   - DOMAIN-SUFFIX,amazon-adsystem.com
   - DOMAIN-SUFFIX,imrworldwide.com
-  - DOMAIN-SUFFIX,match.adsrvr.org
-  - DOMAIN-SUFFIX,sp.analytics.yahoo.com
-  - DOMAIN-SUFFIX,c-hsbc.lytics.io
+  - DOMAIN,match.adsrvr.org
+  - DOMAIN,sp.analytics.yahoo.com
+  - DOMAIN,c-hsbc.lytics.io
   - DOMAIN-SUFFIX,gsght.com
   - DOMAIN-SUFFIX,cdn.cookielaw.org
   - DOMAIN-SUFFIX,sc-static.net
@@ -182,11 +193,11 @@ payload:
   - DOMAIN,capi-automation.s3.us-east-2.amazonaws.com
   - DOMAIN,alb.reddit.com
   - DOMAIN,analytics.tiktok.com
-  - DOMAIN-SUFFIX,visitor-service-ap-east-1.tealiumiq.com
-  - DOMAIN-SUFFIX,visitor-service-ap-northeast-1.tealiumiq.com
-  - DOMAIN-SUFFIX,collect-ap-east-1.tealiumiq.com
-  - DOMAIN-SUFFIX,collect-ap-northeast-1.tealiumiq.com
-  - DOMAIN-SUFFIX,datacloud.tealiumiq.com
+  - DOMAIN,visitor-service-ap-east-1.tealiumiq.com
+  - DOMAIN,visitor-service-ap-northeast-1.tealiumiq.com
+  - DOMAIN,collect-ap-east-1.tealiumiq.com
+  - DOMAIN,collect-ap-northeast-1.tealiumiq.com
+  - DOMAIN,datacloud.tealiumiq.com
   - DOMAIN-SUFFIX,cloudflareinsights.com
   - DOMAIN-SUFFIX,cloudflareinsights-cn.com
   - DOMAIN,opgg.rybbit.com
@@ -198,9 +209,10 @@ payload:
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,browser-intake-us5-datadoghq.com
-  - DOMAIN-SUFFIX,segment.io
-  - DOMAIN-SUFFIX,segment.com
-  - DOMAIN-SUFFIX,posthog.com
+  - DOMAIN,api.segment.io
+  - DOMAIN,cdn.segment.com
+  - DOMAIN,us.i.posthog.com
+  - DOMAIN,us-assets.i.posthog.com
   - DOMAIN,yk-ssp.ad.youku.com
   - DOMAIN,metricreceiver.cellrebel.com
   - DOMAIN,clickstream-data.srcgsre.com
@@ -208,7 +220,7 @@ payload:
   - DOMAIN,e.customeriomail.com
   - DOMAIN,abtest-ch.snssdk.com
   - DOMAIN,log.snssdk.com
-  - DOMAIN-SUFFIX,eyeo.com
+  - DOMAIN,samsung.telemetry.eyeo.com
   - DOMAIN,analytics.oceanengine.com
   - DOMAIN,analytics.tuhu.com
   - DOMAIN,any.pops.fastly-analytics.com
