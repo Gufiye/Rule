@@ -46,3 +46,4 @@ payload:
   - DOMAIN-SUFFIX,samsungweather.com
   - DOMAIN-SUFFIX,aibixby.com
   - DOMAIN,api.knox-matrix.com
+  - IP-CIDR,54.223.4.220/32,no-resolve
