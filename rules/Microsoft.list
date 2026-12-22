@@ -65,6 +65,7 @@ DOMAIN-SUFFIX,azure.com
 DOMAIN-SUFFIX,azureedge.net
 DOMAIN-SUFFIX,microsoftaik.azure.net
 DOMAIN-SUFFIX,watcab01.blob.core.windows.net
+DOMAIN-SUFFIX,weathermapdata.blob.core.windows.net
 DOMAIN-SUFFIX,service.signalr.net
 DOMAIN,edgestorewebpme-d2hnhfgbgnfmfuha.z01.azurefd.net
 DOMAIN,relcomms-prod-dagnegedescbeefs.b02.azurefd.net
