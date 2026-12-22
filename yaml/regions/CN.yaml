@@ -58,6 +58,7 @@ payload:
   - DOMAIN-SUFFIX,amd.com
   - DOMAIN-SUFFIX,amd.com.cn
   - DOMAIN-SUFFIX,radeon.com
+  - DOMAIN-SUFFIX,ati.com
   - DOMAIN-SUFFIX,intel.com
   - DOMAIN-SUFFIX,intel.cn
   - DOMAIN-SUFFIX,intel.com.cn
