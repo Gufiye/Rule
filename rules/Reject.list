@@ -310,3 +310,9 @@ DOMAIN-SUFFIX,eyeo.com
 
 # 巨量引擎统计上报（2026-12-22 DNS 监控新口径捞出）
 DOMAIN,analytics.oceanengine.com
+
+# 统计/遥测精确钉（2026-12-22 DNS 监控新口径捞出，Gemini 评估可拦；socure/oracle 遥测别动）
+DOMAIN,analytics.tuhu.com
+DOMAIN,any.pops.fastly-analytics.com
+DOMAIN,js.hs-analytics.net
+DOMAIN,ums-telemetry-cn.heytapmobi.com
