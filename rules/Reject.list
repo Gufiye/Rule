@@ -314,6 +314,7 @@ DOMAIN,e.customeriomail.com
 # 字节系日志/实验上报（2026-12-21 FlClash 截图，snssdk.com 本体在 CN.list 直连、精确钉靠 Reject 优先命中）
 DOMAIN,abtest-ch.snssdk.com
 DOMAIN,log.snssdk.com
+DOMAIN,abtest3-misc-zjg.zijieapi.com
 
 # eyeo 广告拦截遥测（2026-12-22 连接截图，三星浏览器上报）
 DOMAIN,samsung.telemetry.eyeo.com
