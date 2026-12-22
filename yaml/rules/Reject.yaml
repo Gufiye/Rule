@@ -210,3 +210,7 @@ payload:
   - DOMAIN,log.snssdk.com
   - DOMAIN-SUFFIX,eyeo.com
   - DOMAIN,analytics.oceanengine.com
+  - DOMAIN,analytics.tuhu.com
+  - DOMAIN,any.pops.fastly-analytics.com
+  - DOMAIN,js.hs-analytics.net
+  - DOMAIN,ums-telemetry-cn.heytapmobi.com
