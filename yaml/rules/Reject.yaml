@@ -220,6 +220,7 @@ payload:
   - DOMAIN,e.customeriomail.com
   - DOMAIN,abtest-ch.snssdk.com
   - DOMAIN,log.snssdk.com
+  - DOMAIN,abtest3-misc-zjg.zijieapi.com
   - DOMAIN,samsung.telemetry.eyeo.com
   - DOMAIN,analytics.oceanengine.com
   - DOMAIN,analytics.tuhu.com
