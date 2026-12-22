@@ -63,6 +63,7 @@ DOMAIN,img-s-msn-com.akamaized.net
 # Azure（门户 + 实测 PaaS 精确域）
 DOMAIN-SUFFIX,azure.com
 DOMAIN-SUFFIX,azureedge.net
+DOMAIN-SUFFIX,microsoftaik.azure.net
 DOMAIN-SUFFIX,watcab01.blob.core.windows.net
 DOMAIN-SUFFIX,service.signalr.net
 DOMAIN,edgestorewebpme-d2hnhfgbgnfmfuha.z01.azurefd.net
