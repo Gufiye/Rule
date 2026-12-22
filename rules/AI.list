@@ -66,3 +66,4 @@ DOMAIN,titles.prod.mos.microsoft.com
 # Perplexity
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,fscdn.eppo.cloud
+DOMAIN-SUFFIX,ai-coustics.io
