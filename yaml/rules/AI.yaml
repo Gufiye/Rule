@@ -54,3 +54,4 @@ payload:
   - DOMAIN,titles.prod.mos.microsoft.com
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,fscdn.eppo.cloud
+  - DOMAIN-SUFFIX,ai-coustics.io
