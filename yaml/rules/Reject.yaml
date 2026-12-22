@@ -209,3 +209,4 @@ payload:
   - DOMAIN,abtest-ch.snssdk.com
   - DOMAIN,log.snssdk.com
   - DOMAIN-SUFFIX,eyeo.com
+  - DOMAIN,analytics.oceanengine.com
