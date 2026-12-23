@@ -82,5 +82,9 @@ IP-CIDR,43.160.158.108/32,no-resolve
 IP-CIDR,43.135.121.179/32,no-resolve
 DOMAIN,bybit.ada.support
 
+# PayPal（港区账号，走香港出口）
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
+
 # 香港域名
 DOMAIN-SUFFIX,hk
