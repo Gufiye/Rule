@@ -47,3 +47,4 @@ payload:
   - DOMAIN-SUFFIX,aibixby.com
   - DOMAIN,api.knox-matrix.com
   - IP-CIDR,54.223.4.220/32,no-resolve
+  - IP-CIDR,140.179.108.42/32,no-resolve
