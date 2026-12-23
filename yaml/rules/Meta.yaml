@@ -24,6 +24,9 @@ payload:
   - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,giphy.com
+  - DOMAIN-SUFFIX,amp-endpoint1.com
+  - DOMAIN-SUFFIX,amp-endpoint2.com
+  - DOMAIN-SUFFIX,amp-endpoint3.com
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,museai.com
   - DOMAIN-SUFFIX,ecto1.ai
