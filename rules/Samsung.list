@@ -49,3 +49,4 @@ DOMAIN,api.knox-matrix.com
 
 # Samsung Push Service 接入点（AWS 中国区北京，2026-12-22 实测）
 IP-CIDR,54.223.4.220/32,no-resolve
+IP-CIDR,140.179.108.42/32,no-resolve
