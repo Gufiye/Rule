@@ -23,6 +23,7 @@ payload:
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,giphy.com
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,museai.com
   - DOMAIN-SUFFIX,ecto1.ai
