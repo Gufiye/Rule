@@ -23,6 +23,7 @@ payload:
   - DOMAIN-SUFFIX,iads.unity3d.com
   - DOMAIN,engine-data.unity3d.com
   - DOMAIN,dsp-api.moloco.com
+  - DOMAIN,sdkapi.dsp-api.moloco.com
   - DOMAIN-SUFFIX,rubiconproject.com
   - DOMAIN-SUFFIX,vungle.com
   - DOMAIN-SUFFIX,googlesyndication.com
