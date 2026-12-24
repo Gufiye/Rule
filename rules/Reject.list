@@ -37,6 +37,7 @@ DOMAIN,engine-data.unity3d.com
 
 # 其他广告网络（Duolingo 实测，2026-11-03）
 DOMAIN,dsp-api.moloco.com
+DOMAIN,sdkapi.dsp-api.moloco.com
 DOMAIN-SUFFIX,rubiconproject.com
 DOMAIN-SUFFIX,vungle.com
 DOMAIN-SUFFIX,googlesyndication.com
