@@ -56,3 +56,5 @@ payload:
   - DOMAIN-SUFFIX,fscdn.eppo.cloud
   - DOMAIN-SUFFIX,ai-coustics.io
   - DOMAIN,pplx-res.cloudinary.com
+  - DOMAIN-SUFFIX,pickle.com
+  - DOMAIN-SUFFIX,picklemem.com
