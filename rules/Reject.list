@@ -298,6 +298,7 @@ DOMAIN-SUFFIX,in.appcenter.ms
 DOMAIN-SUFFIX,nr-data.net
 DOMAIN,o4506106988134400.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o22381.ingest.sentry.io
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,browser-intake-datadoghq.com
