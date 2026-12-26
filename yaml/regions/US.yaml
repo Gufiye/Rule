@@ -48,4 +48,5 @@ payload:
   - DOMAIN-SUFFIX,mg.updates.notion.com
   - DOMAIN-SUFFIX,tailscale.com
   - DOMAIN-SUFFIX,tailscale.io
+  - DOMAIN-SUFFIX,finance.yahoo.com
   - DOMAIN-SUFFIX,us
