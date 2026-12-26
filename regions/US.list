@@ -61,5 +61,8 @@ DOMAIN-SUFFIX,mg.updates.notion.com
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
 
+# Yahoo Finance（财经小组件行情）
+DOMAIN-SUFFIX,finance.yahoo.com
+
 # 美国域名
 DOMAIN-SUFFIX,us
