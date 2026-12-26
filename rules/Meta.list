@@ -39,6 +39,7 @@ DOMAIN-SUFFIX,giphy.com
 DOMAIN-SUFFIX,amp-endpoint1.com
 DOMAIN-SUFFIX,amp-endpoint2.com
 DOMAIN-SUFFIX,amp-endpoint3.com
+DOMAIN-SUFFIX,fbpigeon.com
 
 # Muse
 DOMAIN-SUFFIX,muse.ai
