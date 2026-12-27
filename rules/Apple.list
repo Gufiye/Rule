@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,apple.news
 DOMAIN-SUFFIX,shazam.com
+DOMAIN-SUFFIX,ampaeservices.com
 
 # DNS / 边缘
 DOMAIN-SUFFIX,apple-dns.net
