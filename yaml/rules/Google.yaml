@@ -25,6 +25,7 @@ payload:
   - DOMAIN-SUFFIX,googlezip.net
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,cloudshell.dev
+  - DOMAIN-SUFFIX,turns.goog
   - DOMAIN,ohttp-relay-safebrowsing-android.google.fastly-edge.com
   - DOMAIN-SUFFIX,android.com
   - DOMAIN-SUFFIX,googleplay.com
