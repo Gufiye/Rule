@@ -20,6 +20,7 @@ payload:
   - DOMAIN-SUFFIX,itunes.com
   - DOMAIN-SUFFIX,apple.news
   - DOMAIN-SUFFIX,shazam.com
+  - DOMAIN-SUFFIX,ampaeservices.com
   - DOMAIN-SUFFIX,apple-dns.net
   - DOMAIN-SUFFIX,apple-dns.com
   - DOMAIN-SUFFIX,apple
