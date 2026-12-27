@@ -35,6 +35,7 @@ DOMAIN-SUFFIX,usercontent.goog
 DOMAIN-SUFFIX,pki.goog
 DOMAIN-SUFFIX,googlezip.net
 DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,cloudshell.dev
 DOMAIN,ohttp-relay-safebrowsing-android.google.fastly-edge.com
 
 # 安卓 / Play
