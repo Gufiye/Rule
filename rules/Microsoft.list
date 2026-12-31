@@ -97,3 +97,6 @@ DOMAIN-SUFFIX,office365.cn
 DOMAIN-SUFFIX,chinacloudapi.cn
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,onmschina.cn
+
+# SwiftKey
+DOMAIN-SUFFIX,swiftkey.com
