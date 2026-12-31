@@ -72,3 +72,6 @@ DOMAIN,pplx-res.cloudinary.com
 # Pickle
 DOMAIN-SUFFIX,pickle.com
 DOMAIN-SUFFIX,picklemem.com
+
+# Pachat
+DOMAIN-SUFFIX,pachat.ai
