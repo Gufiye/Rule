@@ -231,3 +231,5 @@ payload:
   - DOMAIN,any.pops.fastly-analytics.com
   - DOMAIN,js.hs-analytics.net
   - DOMAIN,ums-telemetry-cn.heytapmobi.com
+  - DOMAIN,api2.amplitude.com
+  - DOMAIN,sr-client-cfg.amplitude.com
