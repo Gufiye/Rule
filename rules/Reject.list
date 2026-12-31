@@ -331,3 +331,7 @@ DOMAIN,analytics.tuhu.com
 DOMAIN,any.pops.fastly-analytics.com
 DOMAIN,js.hs-analytics.net
 DOMAIN,ums-telemetry-cn.heytapmobi.com
+
+# Amplitude 统计与会话回放配置（2027-01-01 DNS 监控）
+DOMAIN,api2.amplitude.com
+DOMAIN,sr-client-cfg.amplitude.com
