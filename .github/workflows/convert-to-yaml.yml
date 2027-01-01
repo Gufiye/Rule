@@ -1,5 +1,9 @@
 name: Convert .list to YAML payload
 
+concurrency:
+  group: convert-to-yaml
+  cancel-in-progress: false
+
 on:
   push:
     branches: [main]
